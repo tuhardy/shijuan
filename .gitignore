@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+
+# 下载的小说内容（每本书一个目录，含 progress.json），不纳入版本库
+*/chapters/
+*/progress.json
+修仙咸湿佬/
+
+# 本地数据与导出
+data/
+exports/
+*.db
+*.sqlite3
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
